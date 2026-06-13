@@ -1,0 +1,539 @@
+/* Custom CSS for QueryTalk AI - Corporate B.Tech Project with Enhanced Peach Theme */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --peach-light: #FFD3AC;
+    --peach-soft: #FFB5AB;
+    --peach-clay: #E39A7B;
+    --peach-sand: #DBB06B;
+    --peach-coral: #FF7F50;
+    --peach-dark: #CD853F;
+}
+
+* {
+    font-family: 'Inter', sans-serif;
+}
+
+.stApp {
+    background: linear-gradient(135deg, var(--peach-light) 0%, var(--peach-soft) 100%);
+    min-height: 100vh;
+}
+
+.main .block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    max-width: 1200px;
+}
+
+.stHeader {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.stSidebar {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-right: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Authentication Pages Styling */
+.auth-container {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(227, 154, 123, 0.2);
+    border: 2px solid var(--peach-soft);
+}
+
+.auth-title {
+    text-align: center;
+    color: var(--peach-clay);
+    font-size: 2em;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+.auth-form .stTextInput>div>div>input,
+.auth-form .stTextInput>div>div>textarea {
+    border-radius: 10px;
+    border: 2px solid #e1e5e9;
+    padding: 12px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    background: #FFFFFF;
+}
+
+.auth-form .stTextInput>div>div>input:focus,
+.auth-form .stTextInput>div>div>textarea:focus {
+    border-color: var(--peach-clay);
+    box-shadow: 0 0 0 3px rgba(227, 154, 123, 0.1);
+    outline: none;
+}
+
+.auth-form .stButton>button {
+    background: linear-gradient(135deg, var(--peach-soft) 0%, var(--peach-clay) 100%);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 30px;
+    font-weight: 600;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    width: 100%;
+    margin: 10px 0;
+    box-shadow: 0 4px 15px rgba(227, 154, 123, 0.3);
+}
+
+.auth-form .stButton>button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(227, 154, 123, 0.4);
+}
+
+.auth-links {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.auth-links a {
+    color: var(--peach-clay);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.auth-links a:hover {
+    text-decoration: underline;
+}
+
+/* Password Strength Indicator */
+.password-strength {
+    margin-top: 5px;
+    padding: 5px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.strength-very-weak { background: #FF4444; color: white; }
+.strength-weak { background: #FF8844; color: white; }
+.strength-medium { background: #FFFF44; color: #333; }
+.strength-strong { background: #88FF44; color: #333; }
+.strength-very-strong { background: #44FF44; color: #333; }
+
+/* Google OAuth Button */
+.google-btn {
+    display: inline-block;
+    background: #4285f4;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    text-align: center;
+    margin: 10px 0;
+    transition: all 0.3s ease;
+}
+
+.google-btn:hover {
+    background: #3367d6;
+    transform: translateY(-2px);
+}
+
+.stTextInput > div > div > input {
+    border-radius: 10px;
+    border: 2px solid #e1e5e9;
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.stTextInput > div > div > input:focus {
+    border-color: var(--peach-clay);
+    box-shadow: 0 0 0 3px rgba(227, 154, 123, 0.1);
+}
+
+.stButton > button {
+    background: linear-gradient(135deg, var(--peach-soft) 0%, var(--peach-clay) 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 0.75rem 2rem;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(227, 154, 123, 0.3);
+}
+
+.stButton > button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(227, 154, 123, 0.4);
+}
+
+.stSelectbox > div > div {
+    border-radius: 10px;
+    border: 2px solid #e1e5e9;
+    transition: all 0.3s ease;
+}
+
+.stSelectbox > div > div:hover {
+    border-color: var(--peach-clay);
+}
+
+.stDataFrame {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.stCodeBlock {
+    background: var(--peach-light);
+    border-radius: 10px;
+    border: 1px solid var(--peach-soft);
+    padding: 1rem;
+    font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+}
+
+.stMarkdown h1, .stMarkdown h2, .stMarkdown h3 {
+    color: var(--peach-clay);
+    font-weight: 600;
+}
+
+.stSuccess {
+    background: linear-gradient(135deg, #4CAF50 0%, #45a049 100%);
+    color: white;
+    border-radius: 10px;
+    border: none;
+}
+
+.stError {
+    background: linear-gradient(135deg, #f44336 0%, #d32f2f 100%);
+    color: white;
+    border-radius: 10px;
+    border: none;
+}
+
+.stWarning {
+    background: linear-gradient(135deg, #ff9800 0%, #f57c00 100%);
+    color: white;
+    border-radius: 10px;
+    border: none;
+}
+
+.stInfo {
+    background: linear-gradient(135deg, #2196F3 0%, #1976D2 100%);
+    color: white;
+    border-radius: 10px;
+    border: none;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(227, 154, 123, 0.5);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(227, 154, 123, 0.7);
+}
+
+/* Analytics section styling */
+.analytics-card {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 1.5rem;
+    margin: 1rem 0;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.metric-card {
+    background: linear-gradient(135deg, var(--peach-soft) 0%, var(--peach-clay) 100%);
+    color: white;
+    border-radius: 10px;
+    padding: 1rem;
+    text-align: center;
+    margin: 0.5rem;
+    box-shadow: 0 4px 15px rgba(227, 154, 123, 0.3);
+}
+
+.metric-value {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0.5rem 0;
+}
+
+.metric-label {
+    font-size: 0.9rem;
+    opacity: 0.9;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* History expander styling */
+.stExpander {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    margin: 0.5rem 0;
+}
+
+.stExpander > div > div {
+    border-radius: 10px;
+}
+
+/* Download buttons styling */
+.stDownloadButton > button {
+    background: linear-gradient(135deg, var(--peach-sand) 0%, var(--peach-clay) 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 0.5rem 1rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.stDownloadButton > button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 15px rgba(227, 154, 123, 0.3);
+}
+
+/* AI Gradient Header */
+.ai-header {
+    width: 100%;
+    padding: 1rem 1.5rem;
+    border-radius: 0 0 20px 20px;
+    background: linear-gradient(135deg, var(--peach-light), var(--peach-soft));
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.ai-header h1 {
+    font-size: 2rem;
+    font-weight: bold;
+    color: white;
+    margin: 0;
+}
+
+.ai-header h1 span {
+    color: var(--peach-sand);
+}
+
+.ai-header button {
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    border: none;
+    border-radius: 10px;
+    padding: 0.5rem 1rem;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.ai-header button:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+/* Glassmorphism panels */
+.glass-panel {
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+    padding: 1rem;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+/* Neumorphism cards */
+.neumorphism-card {
+    background: var(--peach-light);
+    border-radius: 15px;
+    padding: 1.5rem;
+    box-shadow: 8px 8px 20px rgba(227, 154, 123, 0.4), -8px -8px 20px rgba(255, 211, 172, 0.8);
+    margin: 1rem 0;
+}
+
+/* AI Floating Assistant */
+.floating-assistant {
+    position: fixed;
+    bottom: 1.5rem;
+    right: 1.5rem;
+    background: var(--peach-clay);
+    color: white;
+    padding: 1rem;
+    border-radius: 20px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+
+.floating-assistant:hover {
+    transform: scale(1.05);
+}
+
+/* User Dashboard Styling */
+.dashboard-card {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 20px;
+    margin: 10px 0;
+    border: 2px solid var(--peach-soft);
+    box-shadow: 0 4px 15px rgba(227, 154, 123, 0.1);
+}
+
+.dashboard-metric {
+    text-align: center;
+    font-size: 2em;
+    font-weight: 700;
+    color: var(--peach-clay);
+}
+
+.dashboard-label {
+    text-align: center;
+    color: var(--peach-dark);
+    font-weight: 500;
+}
+
+/* Admin Panel Styling */
+.admin-panel {
+    background: linear-gradient(135deg, var(--peach-soft) 0%, var(--peach-clay) 100%);
+    border-radius: 15px;
+    padding: 20px;
+    margin: 20px 0;
+    border: 2px solid var(--peach-coral);
+    color: white;
+}
+
+.admin-title {
+    color: white;
+    font-size: 1.5em;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* Toast Notifications */
+.toast {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 15px 20px;
+    border-radius: 10px;
+    color: white;
+    font-weight: 500;
+    z-index: 1000;
+    animation: slideIn 0.5s ease-out;
+}
+
+.toast-success {
+    background: linear-gradient(135deg, #32CD32 0%, #228B22 100%);
+}
+
+.toast-error {
+    background: linear-gradient(135deg, #DC143C 0%, #B22222 100%);
+}
+
+.toast-info {
+    background: linear-gradient(135deg, #4682B4 0%, #4169E1 100%);
+}
+
+@keyframes slideIn {
+    from { transform: translateX(100%); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+/* Chat Messages */
+.chat-user {
+    background: linear-gradient(135deg, var(--peach-light) 0%, var(--peach-soft) 100%);
+    border-radius: 15px;
+    padding: 10px 15px;
+    margin: 5px 0;
+    border: 1px solid var(--peach-soft);
+}
+
+.chat-assistant {
+    background: linear-gradient(135deg, #E6F3FF 0%, #B0E0E6 100%);
+    border-radius: 15px;
+    padding: 10px 15px;
+    margin: 5px 0;
+    border: 1px solid #4682B4;
+}
+
+/* Loading Animation */
+.loading {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid var(--peach-soft);
+    border-radius: 50%;
+    border-top-color: var(--peach-clay);
+    animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .main .block-container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .stButton > button {
+        width: 100%;
+        margin: 0.5rem 0;
+    }
+
+    .metric-card {
+        margin: 0.25rem;
+        padding: 0.75rem;
+    }
+
+    .metric-value {
+        font-size: 1.5rem;
+    }
+
+    .ai-header {
+        flex-direction: column;
+        gap: 1rem;
+        padding: 1rem;
+    }
+
+    .ai-header h1 {
+        font-size: 1.5rem;
+    }
+
+    .auth-container {
+        margin: 20px;
+        padding: 20px;
+    }
+}

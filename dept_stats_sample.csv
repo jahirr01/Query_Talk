@@ -1,0 +1,10 @@
+DEPT_NAME,StudentCount,FacultyCount,AvgCGPI,CourseCount
+Artificial Intelligence and Data Science,1,0,7.6,0
+Biomedical Engineering,1,1,9.8,1
+CSBS,2,1,7.75,1
+Civil Engineering,1,1,5.7,1
+Computer Engineering,1,1,9.5,2
+Electrical Engineering,1,1,7.8,1
+Electronics and Telecommunication,2,1,8.05,1
+Information Technology,1,1,8.7,1
+Mechanical Engineering,1,1,8.0,1
