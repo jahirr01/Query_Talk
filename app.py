@@ -1166,13 +1166,24 @@ if st.session_state.selected_table and st.session_state.table_schema:
         st.session_state.selected_table,
         st.session_state.table_schema.get(st.session_state.selected_table, [])
     )
+    
     if suggestions:
         st.markdown("**💡 Try asking:**")
         cols = st.columns(len(suggestions))
         for idx, suggestion in enumerate(suggestions):
             if cols[idx].button(f"💬 {suggestion}", key=f"suggestion_{idx}"):
-                st.session_state.question_input = suggestion
+                # 1. Store the suggestion in a temporary state variable
+                st.session_state.pending_question = suggestion
+                # 2. Trigger a rerun to refresh the app
                 st.rerun()
+
+# 3. Define the text_input widget with the 'value' coming from our temp state
+# We use st.session_state.get() to check if a pending question exists
+st.text_input(
+    "Ask a question", 
+    key="question_input", 
+    value=st.session_state.pop("pending_question", "") 
+)
 
 submit = st.button("Submit to get expected Data")
 
